@@ -1,0 +1,120 @@
+{
+  "author": "Muse",
+  "dependencies": {},
+  "keywords": [
+    "pebble-app"
+  ],
+  "name": "jma-weather-app",
+  "pebble": {
+    "displayName": "JMA Weather App",
+    "enableMultiJS": true,
+    "messageKeys": [
+      "REQUEST",
+      "TYPE",
+      "IDX",
+      "CODE",
+      "POP",
+      "MIN",
+      "MAX",
+      "POP0",
+      "POP1",
+      "POP2",
+      "POP3",
+      "WIND",
+      "LOCSTR",
+      "LANG",
+      "LOCSTR_JP",
+      "AREASTR",
+      "AREASTR_JP",
+      "INVERT",
+      "CAT2",
+      "WORD_JP",
+      "WORD_EN",
+      "FORCE"
+    ],
+    "resources": {
+      "media": [
+        {
+          "type": "font",
+          "name": "FONT_JP_BOLD_14",
+          "file": "fonts/jp-bold.ttf",
+          "characterRegex": "[ -~\u3041-\u3096\u30a1-\u30f6\u30fc\u30fb\uff1a\uff0f\u4e00-\u9fff\u3005]",
+          "extended": true
+        },
+        {
+          "type": "font",
+          "name": "FONT_JP_BOLD_18",
+          "file": "fonts/jp-bold.ttf",
+          "characterRegex": "[ -~\u3041-\u3096\u30a1-\u30f6\u30fc\u30fb\uff1a\uff0f\u4e00-\u9fff\u3005]",
+          "extended": true
+        },
+        {
+          "type": "font",
+          "name": "FONT_JP_BOLD_24",
+          "file": "fonts/jp-bold.ttf",
+          "characterRegex": "[ -~\u3041-\u3096\u30a1-\u30f6\u30fc\u30fb\uff1a\uff0f\u4e00-\u9fff\u3005]",
+          "extended": true
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_MENU_ICON",
+          "file": "images/menu_icon.png",
+          "menuIcon": true
+        },
+        {
+          "type": "font",
+          "name": "FONT_NUM_16",
+          "file": "fonts/arialn-bold.ttf",
+          "characterRegex": "[0-9A-Za-z/%C.\\-:() ]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_NUM_18",
+          "file": "fonts/arialn-bold.ttf",
+          "characterRegex": "[0-9A-Za-z/%C.\\-:() ]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_NUM_20",
+          "file": "fonts/arialn-bold.ttf",
+          "characterRegex": "[0-9A-Za-z/%C.\\-:() ]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_NUM_24",
+          "file": "fonts/arialn-bold.ttf",
+          "characterRegex": "[0-9A-Za-z/%C.\\-:() ]"
+        }
+      ]
+    },
+    "sdkVersion": "3",
+    "targetPlatforms": [
+      "aplite",
+      "basalt",
+      "chalk",
+      "diorite",
+      "emery",
+      "flint",
+      "gabbro"
+    ],
+    "usesPermissions": [
+      {
+        "name": "Internet",
+        "parameters": {
+          "domains": [
+            "www.jma.go.jp"
+          ]
+        }
+      }
+    ],
+    "uuid": "e9b9ef92-8b50-4881-88a9-6157816fb900",
+    "watchapp": {
+      "watchface": false
+    },
+    "capabilities": [
+      "configurable"
+    ]
+  },
+  "private": true,
+  "version": "1.2.38"
+}
